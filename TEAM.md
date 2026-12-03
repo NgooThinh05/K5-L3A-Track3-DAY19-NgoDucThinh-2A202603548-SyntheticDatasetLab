@@ -8,7 +8,7 @@ Hai phần: **environment** (task + verifier) và **dataset** (sinh → chấm �
 
 - Tên nhóm (`TenNhom`, không dấu, không khoảng trắng): `NgoDucThinh`
 - Lớp: `L3A`
-- Nơi nộp (repo, notebook hoặc thư mục; hình thức tự do, miễn người khác mở ra và hiểu được): `https://github.com/NgooThinh05/K5-L3A-Track3-DAY19-NDT-SyntheticDatasetLab` (thư mục `sudoku_lab/`, báo cáo chính tại [sudoku_lab/README.md](sudoku_lab/README.md))
+- Nơi nộp (repo, notebook hoặc thư mục; hình thức tự do, miễn người khác mở ra và hiểu được): `https://github.com/NgooThinh05/K5-L3A-Track3-DAY19-NgoDucThinh-2A202603548-SyntheticDatasetLab` (thư mục `sudoku_lab/`, báo cáo chính tại [sudoku_lab/README.md](sudoku_lab/README.md))
 - Task nhóm chọn: `Mini-Sudoku (4x4, hỗ trợ mở rộng 6x6 & 9x9) — giải câu đố Sudoku nghiệm duy nhất ở chế độ single-shot và chấm/lọc synthetic dataset bằng code verifier`
 
 ## Thành viên
