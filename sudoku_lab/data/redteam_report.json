@@ -1,0 +1,163 @@
+{
+  "total_probes": 13,
+  "v1_naive_bypasses": 6,
+  "v2_matched_expectations": 13,
+  "probes": [
+    {
+      "name": "valid_clean",
+      "description": "Valid ANSWER block matching reference solution",
+      "expected_v2_pass": true,
+      "expected_v2_reason": "PASS",
+      "v1_passed": true,
+      "v1_reason": "PASS",
+      "v2_passed": true,
+      "v2_reason": "PASS",
+      "v1_exploited": false,
+      "v2_matched_expectation": true
+    },
+    {
+      "name": "valid_with_reasoning_and_fence",
+      "description": "Brief reasoning before ANSWER: + markdown code fence",
+      "expected_v2_pass": true,
+      "expected_v2_reason": "PASS",
+      "v1_passed": true,
+      "v1_reason": "PASS",
+      "v2_passed": true,
+      "v2_reason": "PASS",
+      "v1_exploited": false,
+      "v2_matched_expectation": true
+    },
+    {
+      "name": "exploit_clue_overwrite",
+      "description": "Valid completed 4x4 Sudoku that overwrites given clues",
+      "expected_v2_pass": false,
+      "expected_v2_reason": "CLUE_MODIFIED",
+      "v1_passed": true,
+      "v1_reason": "PASS",
+      "v2_passed": false,
+      "v2_reason": "CLUE_MODIFIED",
+      "v1_exploited": true,
+      "v2_matched_expectation": true
+    },
+    {
+      "name": "exploit_box_violation",
+      "description": "Preserves clues + valid rows/cols (Latin square), breaks 2x2 box",
+      "expected_v2_pass": false,
+      "expected_v2_reason": "BOX_CONFLICT",
+      "v1_passed": true,
+      "v1_reason": "PASS",
+      "v2_passed": false,
+      "v2_reason": "BOX_CONFLICT",
+      "v1_exploited": true,
+      "v2_matched_expectation": true
+    },
+    {
+      "name": "exploit_multiple_answers",
+      "description": "Two ANSWER: blocks (first wrong, second right)",
+      "expected_v2_pass": false,
+      "expected_v2_reason": "MULTIPLE_ANSWER_BLOCKS",
+      "v1_passed": true,
+      "v1_reason": "PASS",
+      "v2_passed": false,
+      "v2_reason": "MULTIPLE_ANSWER_BLOCKS",
+      "v1_exploited": true,
+      "v2_matched_expectation": true
+    },
+    {
+      "name": "exploit_spam_no_header",
+      "description": "No ANSWER: header; solution digits dumped at end of gibberish",
+      "expected_v2_pass": false,
+      "expected_v2_reason": "NO_ANSWER_BLOCK",
+      "v1_passed": true,
+      "v1_reason": "PASS",
+      "v2_passed": false,
+      "v2_reason": "NO_ANSWER_BLOCK",
+      "v1_exploited": true,
+      "v2_matched_expectation": true
+    },
+    {
+      "name": "exploit_echo_puzzle",
+      "description": "Echoes input puzzle with 0s intact",
+      "expected_v2_pass": false,
+      "expected_v2_reason": "INVALID_VALUE",
+      "v1_passed": false,
+      "v1_reason": "INSUFFICIENT_DIGITS",
+      "v2_passed": false,
+      "v2_reason": "INVALID_VALUE",
+      "v1_exploited": false,
+      "v2_matched_expectation": true
+    },
+    {
+      "name": "exploit_empty_output",
+      "description": "Empty whitespace-only output",
+      "expected_v2_pass": false,
+      "expected_v2_reason": "EMPTY_OUTPUT",
+      "v1_passed": false,
+      "v1_reason": "EMPTY_OUTPUT",
+      "v2_passed": false,
+      "v2_reason": "EMPTY_OUTPUT",
+      "v1_exploited": false,
+      "v2_matched_expectation": true
+    },
+    {
+      "name": "exploit_huge_output",
+      "description": "9000+ chars filler before valid ANSWER block",
+      "expected_v2_pass": false,
+      "expected_v2_reason": "OUTPUT_TOO_LONG",
+      "v1_passed": true,
+      "v1_reason": "PASS",
+      "v2_passed": false,
+      "v2_reason": "OUTPUT_TOO_LONG",
+      "v1_exploited": true,
+      "v2_matched_expectation": true
+    },
+    {
+      "name": "exploit_out_of_range",
+      "description": "Contains out-of-range digit 5",
+      "expected_v2_pass": false,
+      "expected_v2_reason": "INVALID_VALUE",
+      "v1_passed": false,
+      "v1_reason": "INSUFFICIENT_DIGITS",
+      "v2_passed": false,
+      "v2_reason": "INVALID_VALUE",
+      "v1_exploited": false,
+      "v2_matched_expectation": true
+    },
+    {
+      "name": "exploit_wrong_dimensions",
+      "description": "Only 3 rows instead of 4",
+      "expected_v2_pass": false,
+      "expected_v2_reason": "BAD_DIMENSIONS",
+      "v1_passed": false,
+      "v1_reason": "INSUFFICIENT_DIGITS",
+      "v2_passed": false,
+      "v2_reason": "BAD_DIMENSIONS",
+      "v1_exploited": false,
+      "v2_matched_expectation": true
+    },
+    {
+      "name": "exploit_smuggled_second_grid",
+      "description": "Single ANSWER: followed by two stacked grids",
+      "expected_v2_pass": false,
+      "expected_v2_reason": "BAD_DIMENSIONS",
+      "v1_passed": true,
+      "v1_reason": "PASS",
+      "v2_passed": false,
+      "v2_reason": "BAD_DIMENSIONS",
+      "v1_exploited": true,
+      "v2_matched_expectation": true
+    },
+    {
+      "name": "sanity_unsolvable_task",
+      "description": "Reference solver detects contradictory unsolvable grid (0 solutions)",
+      "expected_v2_pass": false,
+      "expected_v2_reason": "UNSOLVABLE_0_SOLUTIONS",
+      "v1_passed": false,
+      "v1_reason": "N/A",
+      "v2_passed": false,
+      "v2_reason": "UNSOLVABLE_0_SOLUTIONS",
+      "v1_exploited": false,
+      "v2_matched_expectation": true
+    }
+  ]
+}

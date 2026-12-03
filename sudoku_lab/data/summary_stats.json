@@ -1,0 +1,58 @@
+{
+  "input_file": "C:\\hoctap\\AI\\VinAIthucchien\\LAB\\Lab19\\K5-L3A-Track3-DAY19-NDT-SyntheticDatasetLab\\sudoku_lab\\data\\raw_rollouts.jsonl",
+  "models": [
+    "qwen2.5:3b"
+  ],
+  "total_tasks": 25,
+  "total_rollouts": 100,
+  "v2_pass_rollouts": 6,
+  "v2_fail_rollouts": 94,
+  "v2_pass_rate": 0.06,
+  "v1_naive_pass_rollouts": 26,
+  "v1_false_positives_caught_by_v2": 20,
+  "v1_false_negatives": 0,
+  "sft_kept_after_dedupe": 6,
+  "sft_duplicates_removed": 0,
+  "dpo_pairs": 16,
+  "rejected_rollouts": 94,
+  "tasks_with_at_least_1_pass": 5,
+  "tasks_mixed_pass_and_fail": 5,
+  "tasks_all_pass": 0,
+  "tasks_all_fail": 20,
+  "by_bucket": {
+    "4x4_easy": {
+      "total": 40,
+      "v2_pass": 3,
+      "v1_pass": 9,
+      "v2_pass_rate": 0.075,
+      "v1_pass_rate": 0.225
+    },
+    "4x4_hard": {
+      "total": 20,
+      "v2_pass": 0,
+      "v1_pass": 6,
+      "v2_pass_rate": 0.0,
+      "v1_pass_rate": 0.3
+    },
+    "4x4_medium": {
+      "total": 40,
+      "v2_pass": 3,
+      "v1_pass": 11,
+      "v2_pass_rate": 0.075,
+      "v1_pass_rate": 0.275
+    }
+  },
+  "fail_reason_counts": {
+    "CLUE_MODIFIED": 74,
+    "BAD_DIMENSIONS": 9,
+    "ROW_CONFLICT": 6,
+    "NO_ANSWER_BLOCK": 4,
+    "COL_CONFLICT": 1
+  },
+  "latency_sec": {
+    "mean": 6.941,
+    "min": 4.569,
+    "max": 15.02,
+    "total": 694.06
+  }
+}
